@@ -1,0 +1,6 @@
+# Personal data: login, history, settings, sessions. NEVER commit.
+claude-config/
+token.txt
+# Large binaries, created by the setup scripts (not redistributed)
+bin/
+.write-test
